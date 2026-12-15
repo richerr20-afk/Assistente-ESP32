@@ -1,0 +1,15 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+!agente_pc_python/.env.example
+esp32_olhos_verdes/.pio/
+agente_pc_python/venv/
+agente_pc_python/__pycache__/
+agente_pc_python/t4_user_profile.json
+public/assets/aistudio/
+
